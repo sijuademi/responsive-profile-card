@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<script
+			src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/js/all.min.js"
+			integrity="sha512-..."
+			crossorigin="anonymous"
+		></script>
+
+		<link rel="stylesheet" href="style.css" />
+		<title>Profile Card</title>
+	</head>
+	<body>
+		<article data-testid="test-profile-card">
+			<header>
+				<figure>
+					<img
+						src="/Profile photo.png"
+						data-testid="test-user-avatar"
+						alt="Ibrahim Adebayo"
+					/>
+				</figure>
+				<h2 data-testid="test-user-name">Ibrahim Adebayo</h2>
+			</header>
+
+			<main>
+				<p data-testid="test-user-bio">
+					I am Ibrahim Adebayo, a graduate of University of Lagos. I am a
+					frontend intern in HNG-14 who aspires to be a frontend developer by
+					next year. I am currently running my national service program. I am a
+					language enthusiast and a polyglot. I also love learning about
+					cultures and animals.
+				</p>
+
+				<section class="interests">
+					<section class="hobbies">
+						<h3>Hobbies</h3>
+						<ul data-testid="test-user-hobbies">
+							<li>Hiking</li>
+							<li>Watching Animes</li>
+							<li>Reading Mangas</li>
+						</ul>
+					</section>
+					<section class="dislikes">
+						<h3>Dislikes</h3>
+						<ul data-testid="test-user-dislikes">
+							<li>Clumsiness</li>
+							<li>Noise</li>
+							<li>Impromptu Deadlines</li>
+						</ul>
+					</section>
+				</section>
+			</main>
+
+			<footer>
+				<nav aria-label="Social Media Links">
+					<ul data-testid="test-user-social-links">
+						<li>
+							<a
+								data-testid="test-user-social-twitter"
+								href="https://x.com/Sijuadebayo"
+								target="_blank"
+								rel="noopener noreferrer"
+								aria-label="Follow Ibrahim Adebayo on X (opens in new tab)"
+							>
+								<i class="fa-brands fa-x-twitter fa-lg" aria-hidden="true"></i>
+							</a>
+						</li>
+						<li>
+							<a
+								data-testid="test-user-social-linkedin"
+								href="https://www.linkedin.com/in/adebayo-ibrahim-sij/"
+								target="_blank"
+								rel="noopener noreferrer"
+								aria-label="Connect with Ibrahim Adebayo on LinkedIn (opens in new tab)"
+							>
+								<i class="fa-brands fa-linkedin fa-lg" aria-hidden="true"></i>
+							</a>
+						</li>
+						<li>
+							<a
+								data-testid="test-user-social-github"
+								href="https://github.com/sijuademi"
+								target="_blank"
+								rel="noopener noreferrer"
+								aria-label="View Ibrahim Adebayo's GitHub profile (opens in new tab)"
+							>
+								<i class="fa-brands fa-github fa-lg" aria-hidden="true"></i>
+							</a>
+						</li>
+					</ul>
+				</nav>
+				<p>
+					Current time (milliseconds):
+					<span data-testid="test-user-time" aria-live="polite"
+						>Loading...</span
+					>
+				</p>
+			</footer>
+		</article>
+
+		<script src="script.js"></script>
+	</body>
+</html>
