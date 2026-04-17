@@ -37,8 +37,8 @@ You do not need to install any dependencies or run `npm install`. Follow these s
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/sijuademi/your-repo-name.git](https://github.com/sijuademi/your-repo-name.git)
-cd your-repo-name
+git clone [https://github.com/sijuademi/responsive-profile-card.git](https://github.com/sijuademi/responsive-profile-card.git)
+cd responsive-profile-card
 ```
 
 ## 👤 Author
